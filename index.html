@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Carnet — Clément Hebert de Beauvoir</title>
-<meta name="description" content="Le carnet de Clément Hebert de Beauvoir — notes sur la finance d'entreprise, l'automatisation et le bricolage web.">
+<meta name="description" content="Cours de philosophie thomiste de niveau master et carnet de Clément Hebert de Beauvoir — philosophie, finance d'entreprise, automatisation et bricolage web.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Carnet — Clément Hebert de Beauvoir">
-<meta property="og:description" content="Notes sur la finance d'entreprise, l'automatisation et le bricolage web.">
+<meta property="og:description" content="Cours de philosophie thomiste, notes sur la finance d'entreprise, l'automatisation et le bricolage web.">
 <meta property="og:url" content="https://clementhebertdebeauvoir-coder.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23b4502a'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Georgia,serif' font-style='italic' fill='%23fffdf8' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
@@ -17,42 +17,51 @@
 
   <header class="site-header">
     <div class="monogram" aria-hidden="true">C</div>
-    <div>
-      <h1 class="site-title"><a href="index.html">Carnet</a></h1>
+    <div class="site-heading">
+      <p class="site-title"><a href="index.html">Carnet</a></p>
       <p class="site-subtitle">Clément Hebert de Beauvoir</p>
     </div>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a href="index.html" aria-current="page">Accueil</a>
+      <a href="cours/">Cours de philosophie</a>
+      <a href="#articles">Articles</a>
+    </nav>
   </header>
   <hr class="header-rule">
 
   <main>
     <section class="hero">
-      <h1>Des notes, des idées,<br>des bricolages.</h1>
-      <p class="tagline">Finance d'entreprise, automatisation, veille sectorielle et expérimentations web — consignées ici, sans algorithme ni intermédiire.</p>
+      <p class="section-label">Cours de philosophie</p>
+      <h1>Penser avec<br>Thomas d’Aquin.</h1>
+      <p class="tagline">Un parcours de philosophie thomiste de niveau master : métaphysique, éthique, philosophie politique et lecture directe des textes.</p>
+      <p class="hero-meta">Programme général et 8 cours · lecture en ligne et téléchargement Word</p>
+      <p class="hero-actions"><a class="primary-link" href="cours/">Découvrir les cours →</a></p>
     </section>
 
-    <p class="section-label">Articles</p>
-    <ul class="post-list">
-      <li>
-        <a class="post-card" href="posts/bienvenue.html">
-          <h2>Bienvenue</h2>
-          <time datetime="2026-11-20">20 novembre 2026</time>
-          <p class="excerpt">Pourquoi ce site existe, ce qu'il y aura dedans, et comment il a été construit de zéro en une soirée.</p>
-          <span class="read-more">Lire l'article →</span>
-        </a>
-      </li>
-      <li>
-        <a class="post-card" href="posts/comment-publier-un-article.html">
-          <h2>Comment publier un article</h2>
-          <time datetime="2026-11-20">20 novembre 2026</time>
-          <p class="excerpt">La structure du site et la marche à suivre, cinq minutes montre en main, pour ajouter un article.</p>
-          <span class="read-more">Lire l'article →</span>
-        </a>
-      </li>
-    </ul>
+    <section id="articles" aria-labelledby="articles-title">
+      <p class="section-label" id="articles-title">Articles</p>
+      <ul class="post-list">
+        <li>
+          <a class="post-card" href="posts/bienvenue.html">
+            <h2>Bienvenue</h2>
+            <time datetime="2026-11-20">20 novembre 2026</time>
+            <p class="excerpt">Pourquoi ce site existe, ce qu'il y aura dedans, et comment il a été construit de zéro en une soirée.</p>
+            <span class="read-more">Lire l'article →</span>
+          </a>
+        </li>
+        <li>
+          <a class="post-card" href="posts/comment-publier-un-article.html">
+            <h2>Comment publier un article</h2>
+            <time datetime="2026-11-20">20 novembre 2026</time>
+            <p class="excerpt">La structure du site et la marche à suivre, cinq minutes montre en main, pour ajouter un article.</p>
+            <span class="read-more">Lire l'article →</span>
+          </a>
+        </li>
+      </ul>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <p>🎧 Nouveau : <a href="podcasts/">Philosopher en podcasts</a> — les 20 plus grands auteurs de philo en 10 séances de 25 min chacun.</p>
     <p>Propulsé par <a href="https://pages.github.com/">GitHub Pages</a> — zéro serveur, zéro base de données.</p>
     <p><a href="https://github.com/clementhebertdebeauvoir-coder">Mon profil GitHub</a> · <a href="https://github.com/clementhebertdebeauvoir-coder/clementhebertdebeauvoir-coder.github.io">Code source du site</a></p>
   </footer>

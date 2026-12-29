@@ -5,10 +5,11 @@ https://clementhebertdebeauvoir-coder.github.io
 
 ## Structure
 
-- index.html : page d'accueil, liste des articles
+- index.html : page d'accueil, accès aux cours et liste des articles
 - style.css : feuille de style du site
+- cours/ : programme général et huit cours de philosophie thomiste en HTML, avec les documents Word dans cours/documents/
 - posts/ : un fichier HTML par article
-- podcasts/ : site de podcasts de philosophie (20 auteurs × 10 séances de 25 min, lecteur intégré, fiches lues par Voxtral) — voir podcasts/README.md
+- podcasts/ : site de podcasts de philosophie conservé et accessible directement, sans mise en avant sur l'accueil — voir podcasts/README.md
 
 ## Publier un article
 
